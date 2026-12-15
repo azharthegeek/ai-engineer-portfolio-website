@@ -216,3 +216,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Private originals (degree scan, raw photos); web copies live in assets/
+pictures-certificates-achievements/

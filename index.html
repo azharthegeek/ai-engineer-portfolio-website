@@ -11,15 +11,111 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://azharops.tech" />
 <meta property="og:image" content="https://azharops.tech/assets/img/portrait-1200.jpg" />
-<meta name="twitter:card" content="summary_large_image" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="1500" />
+<meta property="og:image:alt" content="Portrait of Muhammad Azhar, AI Engineer" />
+<meta property="og:site_name" content="Muhammad Azhar" />
+<meta name="twitter:card" content="summary" />
 <link rel="canonical" href="https://azharops.tech" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232447F5'/%3E%3Ctext x='16' y='23' font-family='Arial,sans-serif' font-size='17' font-weight='700' fill='%23FFFFFF' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="styles.css" />
+<noscript><style>.reveal { opacity: 1; transform: none; }</style></noscript>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Muhammad Azhar",
+  "jobTitle": "AI Engineer",
+  "knowsAbout": ["Large language models", "Retrieval-augmented generation", "AI agents", "Model Context Protocol", "LLM fine-tuning", "LLM inference", "MLOps", "Computer vision"],
+  "address": { "@type": "PostalAddress", "addressLocality": "Karachi", "addressCountry": "PK" },
+  "url": "https://azharops.tech",
+  "image": "https://azharops.tech/assets/img/portrait-1200.jpg",
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Al Nafi"
+  },
+  "alumniOf": [
+    {
+      "@type": "CollegeOrUniversity",
+      "name": "FAST NUCES"
+    },
+    {
+      "@type": "CollegeOrUniversity",
+      "name": "Sindh Madressatul Islam University"
+    }
+  ],
+  "sameAs": [
+    "https://github.com/azharthegeek",
+    "https://linkedin.com/in/azharthegeek",
+    "https://twitter.com/azharthegeek",
+    "https://azharthegeek.medium.com"
+  ],
+  "hasCredential": [
+    {
+      "@type": "EducationalOccupationalCredential",
+      "name": "NASA Space Apps Challenge 2026: Galactic Problem Solver",
+      "credentialCategory": "certificate",
+      "recognizedBy": {
+        "@type": "Organization",
+        "name": "NASA"
+      }
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "name": "Certified Artificial Intelligence Developer",
+      "credentialCategory": "certificate",
+      "recognizedBy": {
+        "@type": "Organization",
+        "name": "PIAIC (Presidential Initiative for AI & Computing)"
+      }
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "name": "Microsoft Certified: Azure AI Fundamentals",
+      "credentialCategory": "certificate",
+      "recognizedBy": {
+        "@type": "Organization",
+        "name": "Microsoft"
+      }
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "name": "AWS Certified Cloud Practitioner",
+      "credentialCategory": "certificate",
+      "validFrom": "2023-01-11",
+      "expires": "2026-01-11",
+      "recognizedBy": {
+        "@type": "Organization",
+        "name": "Amazon Web Services"
+      }
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "name": "AWS Machine Learning Foundations",
+      "credentialCategory": "certificate",
+      "recognizedBy": {
+        "@type": "Organization",
+        "name": "Udacity"
+      }
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "name": "MTA: Introduction to Programming Using Python",
+      "credentialCategory": "certificate",
+      "recognizedBy": {
+        "@type": "Organization",
+        "name": "Microsoft"
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
 <!-- ================ NAV ================ -->
 <header class="nav">
@@ -27,9 +123,10 @@
     <a href="#top" class="logo">Muhammad Azhar</a>
     <nav class="nav-links" aria-label="Primary">
       <a class="nav-link" data-target="work" href="#work">Work</a>
+      <a class="nav-link" data-target="llm" href="#llm">LLM</a>
       <a class="nav-link" data-target="experience" href="#experience">Experience</a>
-      <a class="nav-link" data-target="capabilities" href="#capabilities">Capabilities</a>
-      <a class="nav-link" data-target="background" href="#background">Background</a>
+      <a class="nav-link" data-target="talks" href="#talks">Talks</a>
+      <a class="nav-link" data-target="credentials" href="#credentials">Credentials</a>
     </nav>
     <a class="nav-cta" href="#contact">Get in touch</a>
     <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
@@ -37,14 +134,17 @@
       <span class="bar"></span>
     </button>
   </div>
+  <div class="progress" aria-hidden="true"></div>
 </header>
 
 <!-- ================ MOBILE MENU ================ -->
 <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
   <nav class="mobile-menu-inner" aria-label="Mobile">
     <a class="m-link" href="#work">Work</a>
+    <a class="m-link" href="#llm">LLM</a>
     <a class="m-link" href="#experience">Experience</a>
-    <a class="m-link" href="#capabilities">Capabilities</a>
+    <a class="m-link" href="#talks">Talks</a>
+    <a class="m-link" href="#credentials">Credentials</a>
     <a class="m-link" href="#background">Background</a>
     <a class="m-link" href="#contact">Contact</a>
     <div class="m-channels">
@@ -55,20 +155,23 @@
   </nav>
 </div>
 
-<main>
+<main id="main">
 <!-- ================ HERO ================ -->
 <section class="hero" id="top">
+  <div class="hero-bg" aria-hidden="true"></div>
   <div class="container hero-grid">
     <div class="hero-copy">
       <p class="pill reveal"><span class="status-dot"></span>Open to full-time &amp; contract roles</p>
 
-      <h1 class="display reveal">I build AI systems that <span class="accent">survive production.</span></h1>
+      <h1 class="display stream" aria-label="I build AI systems that survive production.">I build AI systems that <span class="accent">survive production.</span></h1>
 
       <p class="hero-lede reveal">
         I'm Muhammad Azhar, an AI Engineer in Karachi. I ship production LLM, RAG and
         computer-vision systems: satellite imagery for precision agriculture,
         medical-imaging diagnostics and Roman-Urdu NLP.
       </p>
+
+      <ul class="pipeline reveal" aria-label="How I build LLM systems"><li>ingest</li><li>embed</li><li>retrieve</li><li>generate</li><li>evaluate</li><li>deploy</li></ul>
 
       <div class="hero-ctas reveal">
         <a class="btn btn-primary" href="mailto:azharthegeek@gmail.com">Email me <span aria-hidden="true">→</span></a>
@@ -77,7 +180,7 @@
         <a class="btn btn-ghost" href="#work">See my work <span aria-hidden="true">↓</span></a>
       </div>
 
-      <p class="hero-meta reveal">Remote or hybrid · Replies within 24h</p>
+      <p class="hero-meta reveal">Karachi (UTC+5) · Remote or hybrid · <a class="link" href="https://github.com/azharthegeek" target="_blank" rel="noopener">GitHub</a> · <a class="link" href="https://linkedin.com/in/azharthegeek" target="_blank" rel="noopener">LinkedIn</a></p>
     </div>
 
     <figure class="portrait reveal">
@@ -97,19 +200,19 @@
 <section class="proof" aria-label="Highlights">
   <div class="container proof-grid">
     <div class="stat reveal">
-      <div class="stat-num">10×</div>
+      <div class="stat-num" data-count="10" data-suffix="×">10×</div>
       <div class="stat-lbl">Workflow speed-up delivered at Al Nafi</div>
     </div>
     <div class="stat reveal">
-      <div class="stat-num">150+</div>
+      <div class="stat-num" data-count="150" data-suffix="+">150+</div>
       <div class="stat-lbl">Models deployed to production</div>
     </div>
     <div class="stat reveal">
-      <div class="stat-num">4+</div>
+      <div class="stat-num" data-count="4" data-suffix="+">4+</div>
       <div class="stat-lbl">Years building production AI</div>
     </div>
     <div class="stat reveal">
-      <div class="stat-num">2</div>
+      <div class="stat-num" data-count="2" data-suffix="">2</div>
       <div class="stat-lbl">Peer-reviewed research papers</div>
     </div>
   </div>
@@ -125,7 +228,7 @@
 
     <article class="project">
       <a class="project-media reveal" href="https://agri.techshoor.com/" target="_blank" rel="noopener">
-        <img loading="lazy" decoding="async" src="assets/projects/project-1.png" alt="TechShoor Agri dashboard showing satellite crop-health maps" />
+        <img loading="lazy" decoding="async" src="assets/projects/project-1.png" width="1080" height="608" alt="TechShoor Agri dashboard showing satellite crop-health maps" />
       </a>
       <div class="project-body">
         <div class="project-title reveal">
@@ -150,7 +253,7 @@
 
     <article class="project">
       <a class="project-media reveal" href="https://mediscan.techshoor.com/" target="_blank" rel="noopener">
-        <img loading="lazy" decoding="async" src="assets/projects/project-3.png" alt="MediScan fracture detection on an X-ray" />
+        <img loading="lazy" decoding="async" src="assets/projects/project-3.png" width="1080" height="608" alt="MediScan fracture detection on an X-ray" />
       </a>
       <div class="project-body">
         <div class="project-title reveal">
@@ -175,7 +278,7 @@
 
     <article class="project">
       <a class="project-media reveal" href="https://github.com/azharthegeek/sentiment-analysis-roman-urdu" target="_blank" rel="noopener">
-        <img loading="lazy" decoding="async" src="assets/projects/project-2.png" alt="Roman-Urdu sentiment analysis web app" />
+        <img loading="lazy" decoding="async" src="assets/projects/project-2.png" width="1080" height="608" alt="Roman-Urdu sentiment analysis web app" />
       </a>
       <div class="project-body">
         <div class="project-title reveal">
@@ -197,6 +300,145 @@
         </div>
       </div>
     </article>
+  </div>
+</section>
+
+<!-- ================ LLM ENGINEERING ================ -->
+<section id="llm" class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">LLM engineering</p>
+      <h2>How I build LLM systems.</h2>
+    </div>
+
+    <div class="caps caps--3">
+      <div class="cap reveal">
+        <h3>01 · retrieval</h3>
+        <p class="cap-lede">RAG that cites its sources.</p>
+        <p class="cap-text">Ingestion, chunking, embeddings and retrieval tuned against real questions, so answers stay grounded in the documents and say where they came from.</p>
+        <ul><li>LlamaIndex</li><li>LangChain</li><li>Pinecone</li><li>ChromaDB</li><li>Milvus</li></ul>
+      </div>
+      <div class="cap reveal">
+        <h3>02 · agents</h3>
+        <p class="cap-lede">Agents you can trace.</p>
+        <p class="cap-text">Multi-step agents with tool calling, state and guardrails, built as graphs so every step can be inspected, retried and tested.</p>
+        <ul><li>LangGraph</li><li>Tool calling</li><li>OpenAI</li><li>Anthropic</li></ul>
+      </div>
+      <div class="cap reveal">
+        <h3>03 · mcp</h3>
+        <p class="cap-lede">Tools exposed over MCP.</p>
+        <p class="cap-text">Model Context Protocol servers that give models access to internal tools and data through one standard interface instead of one-off integrations.</p>
+        <ul><li>MCP servers</li><li>MCP clients</li></ul>
+      </div>
+      <div class="cap reveal">
+        <h3>04 · fine-tuning</h3>
+        <p class="cap-lede">Fine-tune when it pays off.</p>
+        <p class="cap-text">Prompting and retrieval come first. When they are not enough: dataset preparation, training runs and held-out evaluation before a model ships.</p>
+        <ul><li>PyTorch</li><li>TensorFlow</li><li>Keras</li></ul>
+      </div>
+      <div class="cap reveal">
+        <h3>05 · inference</h3>
+        <p class="cap-lede">Inference as a product.</p>
+        <p class="cap-text">Models served as APIs with streaming, batching and caching, containerized and sized for latency and cost.</p>
+        <ul><li>FastAPI</li><li>Docker</li><li>Kubernetes</li></ul>
+      </div>
+      <div class="cap reveal">
+        <h3>06 · evaluation</h3>
+        <p class="cap-lede">Measured before it ships.</p>
+        <p class="cap-text">Traces, test sets and regression checks, so a prompt or model change is scored before it reaches users.</p>
+        <ul><li>Langfuse</li><li>Test sets</li><li>Tracing</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================ CAPABILITIES ================ -->
+<section id="capabilities" class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Capabilities</p>
+      <h2>What I can do for your team.</h2>
+    </div>
+
+    <div class="caps">
+      <div class="cap reveal">
+        <h3>Generative AI &amp; LLMs</h3>
+        <p class="cap-lede">Ship RAG and agent systems to production.</p>
+        <ul><li>OpenAI</li><li>Anthropic</li><li>DeepSeek</li><li>LangChain</li><li>LangGraph</li><li>LlamaIndex</li><li>MCP</li><li>Flowise</li><li>Langfuse</li></ul>
+      </div>
+      <div class="cap reveal">
+        <h3>ML &amp; Deep Learning</h3>
+        <p class="cap-lede">Train and evaluate custom vision and NLP models.</p>
+        <ul><li>Python</li><li>TensorFlow</li><li>PyTorch</li><li>Keras</li><li>scikit-learn</li><li>OpenCV</li></ul>
+      </div>
+      <div class="cap reveal">
+        <h3>Vector &amp; Data</h3>
+        <p class="cap-lede">Design retrieval and data pipelines that scale.</p>
+        <ul><li>Pinecone</li><li>ChromaDB</li><li>Milvus</li><li>Airbyte</li><li>PostgreSQL</li></ul>
+      </div>
+      <div class="cap reveal">
+        <h3>Infra &amp; MLOps</h3>
+        <p class="cap-lede">Deploy, monitor and scale models as APIs.</p>
+        <ul><li>FastAPI</li><li>Docker</li><li>Kubernetes</li><li>AWS</li><li>Azure</li><li>Firebase</li><li>Linux</li></ul>
+      </div>
+    </div>
+
+    <div class="marquee reveal" role="group" aria-label="Tools I work with">
+      <ul class="marquee-track">
+        <li><img src="assets/skills/python.webp" alt="Python" width="512" height="512" decoding="async" /></li>
+        <li><img src="assets/skills/openai.webp" alt="OpenAI" width="512" height="512" decoding="async" /></li>
+        <li><img src="assets/skills/anthropic.webp" alt="Anthropic" width="246" height="246" decoding="async" /></li>
+        <li><img src="assets/skills/deepseek.webp" alt="DeepSeek" width="512" height="512" decoding="async" /></li>
+        <li><img src="assets/skills/langchain.webp" alt="LangChain" width="512" height="512" decoding="async" /></li>
+        <li><img src="assets/skills/langgraph.webp" alt="LangGraph" width="512" height="512" decoding="async" /></li>
+        <li><img src="assets/skills/llamaindex.webp" alt="LlamaIndex" width="512" height="512" decoding="async" /></li>
+        <li><img src="assets/skills/flowise.webp" alt="Flowise" width="512" height="512" decoding="async" /></li>
+        <li><img src="assets/skills/langfuse.webp" alt="Langfuse" width="512" height="512" decoding="async" /></li>
+        <li><img src="assets/skills/tensorflow.webp" alt="TensorFlow" width="512" height="512" decoding="async" /></li>
+        <li><img src="assets/skills/keras.webp" alt="Keras" width="512" height="512" decoding="async" /></li>
+        <li><img src="assets/skills/scikitlearn.webp" alt="scikit-learn" width="512" height="512" decoding="async" /></li>
+        <li><img src="assets/skills/opencv.webp" alt="OpenCV" width="512" height="512" decoding="async" /></li>
+        <li><img src="assets/skills/matplotlib.webp" alt="Matplotlib" width="512" height="512" decoding="async" /></li>
+        <li><img src="assets/skills/pinecone.webp" alt="Pinecone" width="512" height="512" decoding="async" /></li>
+        <li><img src="assets/skills/chromadb.webp" alt="ChromaDB" width="512" height="512" decoding="async" /></li>
+        <li><img src="assets/skills/milvus.webp" alt="Milvus" width="512" height="512" decoding="async" /></li>
+        <li><img src="assets/skills/airbyte.webp" alt="Airbyte" width="512" height="512" decoding="async" /></li>
+        <li><img src="assets/skills/fastapi.webp" alt="FastAPI" width="512" height="512" decoding="async" /></li>
+        <li><img src="assets/skills/docker.webp" alt="Docker" width="1316" height="1126" decoding="async" /></li>
+        <li><img src="assets/skills/kubernetes.webp" alt="Kubernetes" width="512" height="512" decoding="async" /></li>
+        <li><img src="assets/skills/aws.webp" alt="AWS" width="512" height="512" decoding="async" /></li>
+        <li><img src="assets/skills/azure.webp" alt="Azure" width="512" height="512" decoding="async" /></li>
+        <li><img src="assets/skills/firebase.webp" alt="Firebase" width="373" height="512" decoding="async" /></li>
+        <li><img src="assets/skills/linux.webp" alt="Linux" width="1000" height="1160" decoding="async" /></li>
+        <li><img src="assets/skills/selenium.webp" alt="Selenium" width="512" height="512" decoding="async" /></li>
+        <li aria-hidden="true"><img src="assets/skills/python.webp" alt="" width="512" height="512" loading="lazy" decoding="async" /></li>
+        <li aria-hidden="true"><img src="assets/skills/openai.webp" alt="" width="512" height="512" loading="lazy" decoding="async" /></li>
+        <li aria-hidden="true"><img src="assets/skills/anthropic.webp" alt="" width="246" height="246" loading="lazy" decoding="async" /></li>
+        <li aria-hidden="true"><img src="assets/skills/deepseek.webp" alt="" width="512" height="512" loading="lazy" decoding="async" /></li>
+        <li aria-hidden="true"><img src="assets/skills/langchain.webp" alt="" width="512" height="512" loading="lazy" decoding="async" /></li>
+        <li aria-hidden="true"><img src="assets/skills/langgraph.webp" alt="" width="512" height="512" loading="lazy" decoding="async" /></li>
+        <li aria-hidden="true"><img src="assets/skills/llamaindex.webp" alt="" width="512" height="512" loading="lazy" decoding="async" /></li>
+        <li aria-hidden="true"><img src="assets/skills/flowise.webp" alt="" width="512" height="512" loading="lazy" decoding="async" /></li>
+        <li aria-hidden="true"><img src="assets/skills/langfuse.webp" alt="" width="512" height="512" loading="lazy" decoding="async" /></li>
+        <li aria-hidden="true"><img src="assets/skills/tensorflow.webp" alt="" width="512" height="512" loading="lazy" decoding="async" /></li>
+        <li aria-hidden="true"><img src="assets/skills/keras.webp" alt="" width="512" height="512" loading="lazy" decoding="async" /></li>
+        <li aria-hidden="true"><img src="assets/skills/scikitlearn.webp" alt="" width="512" height="512" loading="lazy" decoding="async" /></li>
+        <li aria-hidden="true"><img src="assets/skills/opencv.webp" alt="" width="512" height="512" loading="lazy" decoding="async" /></li>
+        <li aria-hidden="true"><img src="assets/skills/matplotlib.webp" alt="" width="512" height="512" loading="lazy" decoding="async" /></li>
+        <li aria-hidden="true"><img src="assets/skills/pinecone.webp" alt="" width="512" height="512" loading="lazy" decoding="async" /></li>
+        <li aria-hidden="true"><img src="assets/skills/chromadb.webp" alt="" width="512" height="512" loading="lazy" decoding="async" /></li>
+        <li aria-hidden="true"><img src="assets/skills/milvus.webp" alt="" width="512" height="512" loading="lazy" decoding="async" /></li>
+        <li aria-hidden="true"><img src="assets/skills/airbyte.webp" alt="" width="512" height="512" loading="lazy" decoding="async" /></li>
+        <li aria-hidden="true"><img src="assets/skills/fastapi.webp" alt="" width="512" height="512" loading="lazy" decoding="async" /></li>
+        <li aria-hidden="true"><img src="assets/skills/docker.webp" alt="" width="1316" height="1126" loading="lazy" decoding="async" /></li>
+        <li aria-hidden="true"><img src="assets/skills/kubernetes.webp" alt="" width="512" height="512" loading="lazy" decoding="async" /></li>
+        <li aria-hidden="true"><img src="assets/skills/aws.webp" alt="" width="512" height="512" loading="lazy" decoding="async" /></li>
+        <li aria-hidden="true"><img src="assets/skills/azure.webp" alt="" width="512" height="512" loading="lazy" decoding="async" /></li>
+        <li aria-hidden="true"><img src="assets/skills/firebase.webp" alt="" width="373" height="512" loading="lazy" decoding="async" /></li>
+        <li aria-hidden="true"><img src="assets/skills/linux.webp" alt="" width="1000" height="1160" loading="lazy" decoding="async" /></li>
+        <li aria-hidden="true"><img src="assets/skills/selenium.webp" alt="" width="512" height="512" loading="lazy" decoding="async" /></li>
+      </ul>
+    </div>
   </div>
 </section>
 
@@ -257,36 +499,180 @@
   </div>
 </section>
 
-<!-- ================ CAPABILITIES ================ -->
-<section id="capabilities" class="section">
+<!-- ================ TALKS ================ -->
+<section id="talks" class="section">
   <div class="container">
     <div class="section-head reveal">
-      <p class="eyebrow">Capabilities</p>
-      <h2>What I can do for your team.</h2>
+      <p class="eyebrow">Talks &amp; recognition</p>
+      <h2>Teaching what I ship.</h2>
     </div>
 
-    <div class="caps">
-      <div class="cap reveal">
-        <h3>Generative AI &amp; LLMs</h3>
-        <p class="cap-lede">Ship RAG and agent systems to production.</p>
-        <ul><li>OpenAI</li><li>Anthropic</li><li>DeepSeek</li><li>LangChain</li><li>LangGraph</li><li>LlamaIndex</li><li>Flowise</li><li>Langfuse</li></ul>
-      </div>
-      <div class="cap reveal">
-        <h3>ML &amp; Deep Learning</h3>
-        <p class="cap-lede">Train and evaluate custom vision and NLP models.</p>
-        <ul><li>Python</li><li>TensorFlow</li><li>PyTorch</li><li>Keras</li><li>scikit-learn</li><li>OpenCV</li></ul>
-      </div>
-      <div class="cap reveal">
-        <h3>Vector &amp; Data</h3>
-        <p class="cap-lede">Design retrieval and data pipelines that scale.</p>
-        <ul><li>Pinecone</li><li>ChromaDB</li><li>Milvus</li><li>Airbyte</li><li>PostgreSQL</li></ul>
-      </div>
-      <div class="cap reveal">
-        <h3>Infra &amp; MLOps</h3>
-        <p class="cap-lede">Deploy, monitor and scale models as APIs.</p>
-        <ul><li>FastAPI</li><li>Docker</li><li>Kubernetes</li><li>AWS</li><li>Azure</li><li>Firebase</li><li>Linux</li></ul>
+    <div class="talk-feature reveal">
+      <a class="talk-feature-media" href="assets/talks/alnafi-mega-event-ai-chatbots-workshop.webp" data-lightbox="talks" data-caption="Workshop on AI chatbots at the Al Nafi International College Mega Educational Event 2026"><img src="assets/talks/alnafi-mega-event-ai-chatbots-workshop.webp" srcset="assets/talks/alnafi-mega-event-ai-chatbots-workshop-thumb.webp 640w, assets/talks/alnafi-mega-event-ai-chatbots-workshop.webp 1400w" sizes="(max-width: 960px) 92vw, 620px" alt="Muhammad Azhar receiving a memento on stage at the Al Nafi International College Mega Educational Event 2026" width="1400" height="933" loading="lazy" decoding="async" /></a>
+      <div class="talk-feature-body">
+        <span class="mono-label">2026 · Al Nafi International College</span>
+        <h3>Workshop on AI Chatbots, Mega Educational Event 2026</h3>
+        <p>Ran a workshop on AI chatbots at Al Nafi International College's Mega Educational Event 2026.</p>
       </div>
     </div>
+
+    <div class="talk-grid">
+      <article class="talk reveal">
+        <a class="talk-media" href="assets/talks/gutech-rag-workshop-speaking.webp" data-lightbox="talks" data-caption="Speaking at the RAG chatbot workshop at GU Tech, 25 Nov 2026"><img src="assets/talks/gutech-rag-workshop-speaking-thumb.webp" alt="Muhammad Azhar speaking at the RAG chatbot workshop at GU Tech" width="640" height="640" loading="lazy" decoding="async" /></a>
+        <div class="talk-body">
+          <span class="mono-label">25 Nov 2026 · GU Tech</span>
+          <h3>Low-Code/No-Code AI Chatbots: Building RAG-Powered Assistants with Dify/Langflow</h3>
+          <p>Open workshop at GU Tech (Ghazali University School of Technology), Karachi. Covered the RAG pipeline (ingest, chunk, embed, store, retrieve, generate), building a knowledge-base chatbot, guardrails, and publishing as a widget or API. Received a Shield of Appreciation.</p>
+          <div class="talk-more">
+            <a class="link" href="assets/talks/gutech-rag-workshop-poster.webp" data-lightbox="talks" data-caption="Poster for the Low-Code/No-Code AI Chatbots workshop at GU Tech">Poster</a>
+            <a class="link" href="assets/talks/gutech-rag-workshop-audience.webp" data-lightbox="talks" data-caption="Workshop participants at GU Tech">Audience</a>
+            <a class="link" href="assets/talks/gutech-shield-of-appreciation.webp" data-lightbox="talks" data-caption="Shield of Appreciation from GU Tech">Shield of Appreciation</a>
+          </div>
+        </div>
+      </article>
+      <article class="talk reveal">
+        <a class="talk-media" href="assets/talks/gutech-code-to-cloud-poster.webp" data-lightbox="talks" data-caption="Poster for the From Code to Cloud seminar hosted by GU Tech, 31 Jul 2026"><img src="assets/talks/gutech-code-to-cloud-poster-thumb.webp" alt="Poster for the From Code to Cloud seminar hosted by GU Tech" width="640" height="640" loading="lazy" decoding="async" /></a>
+        <div class="talk-body">
+          <span class="mono-label">31 Jul 2026 · GU Tech</span>
+          <h3>From Code to Cloud: Linux, GitHub, Containers &amp; DevOps</h3>
+          <p>Seminar hosted by GU Tech, joined over Google Meet. Containerizing a Python GenAI app with Docker and a simple CI/CD pipeline with GitHub Actions.</p>
+        </div>
+      </article>
+      <article class="talk reveal">
+        <a class="talk-media" href="assets/talks/alnafi-vibecoding-poster.webp" data-lightbox="talks" data-caption="Poster for the Hands-On Vibecoding Workshop at Al Nafi International College, 29 Nov 2026"><img src="assets/talks/alnafi-vibecoding-poster-thumb.webp" alt="Poster for the Hands-On Vibecoding Workshop at Al Nafi International College" width="640" height="640" loading="lazy" decoding="async" /></a>
+        <div class="talk-body">
+          <span class="mono-label">29 Nov 2026 · Al Nafi International College</span>
+          <h3>Hands-On Vibecoding Workshop: Build Your Own Chatbot</h3>
+          <p>Workshop at Al Nafi International College, Karachi, co-led with Muhammad Sameer.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================ CREDENTIALS ================ -->
+<section id="credentials" class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Credentials</p>
+      <h2>Certified, and still studying.</h2>
+    </div>
+
+    <div class="cred-grid">
+      <figure class="cred reveal">
+        <a class="cred-media" href="assets/certificates/nasa-space-apps-2026.webp" data-lightbox="credentials" data-caption="NASA Space Apps Challenge 2026: Galactic Problem Solver, NASA, 14–15 Nov 2026"><img src="assets/certificates/nasa-space-apps-2026-thumb.webp" alt="NASA Space Apps Challenge 2026: Galactic Problem Solver certificate from NASA" width="640" height="495" loading="lazy" decoding="async" /></a>
+        <figcaption class="cred-body">
+          <span class="mono-label">NASA · 14–15 Nov 2026</span>
+          <h3>NASA Space Apps Challenge 2026: Galactic Problem Solver</h3>
+        </figcaption>
+      </figure>
+      <figure class="cred reveal">
+        <a class="cred-media" href="assets/certificates/piaic-certified-ai-developer.webp" data-lightbox="credentials" data-caption="Certified Artificial Intelligence Developer, PIAIC (Presidential Initiative for AI &amp; Computing), 30 Jan 2023"><img src="assets/certificates/piaic-certified-ai-developer-thumb.webp" alt="Certified Artificial Intelligence Developer certificate from PIAIC (Presidential Initiative for AI &amp; Computing)" width="640" height="452" loading="lazy" decoding="async" /></a>
+        <figcaption class="cred-body">
+          <span class="mono-label">PIAIC · 30 Jan 2023</span>
+          <h3>Certified Artificial Intelligence Developer</h3>
+          <p class="cred-id">Certificate No 2023010038252</p>
+        </figcaption>
+      </figure>
+      <figure class="cred reveal">
+        <a class="cred-media" href="assets/certificates/azure-ai-fundamentals.webp" data-lightbox="credentials" data-caption="Microsoft Certified: Azure AI Fundamentals, Microsoft, 29 May 2021"><img src="assets/certificates/azure-ai-fundamentals-thumb.webp" alt="Microsoft Certified: Azure AI Fundamentals certificate from Microsoft" width="640" height="452" loading="lazy" decoding="async" /></a>
+        <figcaption class="cred-body">
+          <span class="mono-label">Microsoft · 29 May 2021</span>
+          <h3>Microsoft Certified: Azure AI Fundamentals</h3>
+          <p class="cred-id">ID H834-1299</p>
+        </figcaption>
+      </figure>
+      <figure class="cred reveal">
+        <a class="cred-media" href="assets/certificates/aws-ml-foundations.webp" data-lightbox="credentials" data-caption="AWS Machine Learning Foundations, Udacity, 22 Oct 2021"><img src="assets/certificates/aws-ml-foundations-thumb.webp" alt="AWS Machine Learning Foundations certificate from Udacity" width="640" height="494" loading="lazy" decoding="async" /></a>
+        <figcaption class="cred-body">
+          <span class="mono-label">Udacity, AWS ML Scholarship · 22 Oct 2021</span>
+          <h3>AWS Machine Learning Foundations</h3>
+          <p class="cred-id">ID XGD4VVRC</p>
+        </figcaption>
+      </figure>
+    </div>
+
+    <p class="list-label reveal">Also completed</p>
+    <ol class="rows">
+      <li class="row reveal">
+        <div class="row-meta">Aug 2023</div>
+        <div class="row-main">
+          <h3>Machine Learning Engineering for Production (MLOps) Specialization</h3>
+          <p class="row-sub">DeepLearning.AI</p>
+        </div>
+        <div class="row-desc"><p class="cred-id">ID QEJF6UQXJSZJ</p></div>
+      </li>
+      <li class="row reveal">
+        <div class="row-meta">Jan 2023 — Jan 2026</div>
+        <div class="row-main">
+          <h3>AWS Certified Cloud Practitioner</h3>
+          <p class="row-sub">Amazon Web Services · expired</p>
+        </div>
+        <div class="row-desc">
+          <p class="cred-id">ID H4BHLYPCSMF412G9</p>
+          <a class="link" href="assets/certificates/aws-cloud-practitioner.webp" data-lightbox="credentials" data-caption="AWS Certified Cloud Practitioner, Amazon Web Services, valid Jan 2023 — Jan 2026 (expired)">View certificate →</a>
+        </div>
+      </li>
+      <li class="row reveal">
+        <div class="row-meta">Dec 2022</div>
+        <div class="row-main">
+          <h3>Foundations of Geographic Information Systems (GIS)</h3>
+          <p class="row-sub">LinkedIn Learning</p>
+        </div>
+        <div class="row-desc"></div>
+      </li>
+      <li class="row reveal">
+        <div class="row-meta">Dec 2020</div>
+        <div class="row-main">
+          <h3>MTA: Introduction to Programming Using Python</h3>
+          <p class="row-sub">Microsoft</p>
+        </div>
+        <div class="row-desc">
+          <p class="cred-id">ID wM43X-FaXo</p>
+          <a class="link" href="assets/certificates/mta-python.webp" data-lightbox="credentials" data-caption="MTA: Introduction to Programming Using Python, Microsoft, 28 Dec 2020">View certificate →</a>
+        </div>
+      </li>
+      <li class="row reveal">
+        <div class="row-meta">Sep 2020</div>
+        <div class="row-main">
+          <h3>Deep Learning NLP: Training GPT-2 from Scratch</h3>
+          <p class="row-sub">Coursera</p>
+        </div>
+        <div class="row-desc"></div>
+      </li>
+      <li class="row reveal">
+        <div class="row-meta">Sep 2020</div>
+        <div class="row-main">
+          <h3>Linux for Developers</h3>
+          <p class="row-sub">The Linux Foundation</p>
+        </div>
+        <div class="row-desc"></div>
+      </li>
+      <li class="row reveal">
+        <div class="row-meta">Jun 2020</div>
+        <div class="row-main">
+          <h3>Neural Networks and Deep Learning</h3>
+          <p class="row-sub">DeepLearning.AI</p>
+        </div>
+        <div class="row-desc"></div>
+      </li>
+      <li class="row reveal">
+        <div class="row-meta">Mar 2020</div>
+        <div class="row-main">
+          <h3>PCAP: Programming Essentials in Python</h3>
+          <p class="row-sub">Cisco Networking Academy</p>
+        </div>
+        <div class="row-desc"></div>
+      </li>
+      <li class="row reveal">
+        <div class="row-meta">May 2019</div>
+        <div class="row-main">
+          <h3>AI For Everyone</h3>
+          <p class="row-sub">DeepLearning.AI</p>
+        </div>
+        <div class="row-desc"><p class="cred-id">ID HWW92SUYXF69</p></div>
+      </li>
+    </ol>
   </div>
 </section>
 
@@ -314,7 +700,10 @@
           <h3>BS, Computer Science</h3>
           <p class="row-sub">Sindh Madressatul Islam University</p>
         </div>
-        <div class="row-desc"><p>Best Final-Year Project Award. CGPA 3.17.</p></div>
+        <div class="row-desc">
+          <p>Best Final-Year Project Award. CGPA 3.17.</p>
+          <a class="link" href="assets/journey/smiu-convocation.webp" data-lightbox="degree" data-caption="Receiving my BS Computer Science degree at the SMIU convocation">Convocation photo →</a>
+        </div>
       </li>
       <li class="row reveal">
         <div class="row-meta">2019 — 2021</div>
@@ -322,7 +711,7 @@
           <h3>Diploma, Artificial Intelligence</h3>
           <p class="row-sub">PIAIC</p>
         </div>
-        <div class="row-desc"><p>90.23 percentile.</p></div>
+        <div class="row-desc"><p>Grade A in all four quarters, at the 87th to 93rd percentile (92.67, 90.25, 87, 91). Certified AI Developer, Jan 2023.</p></div>
       </li>
     </ol>
 
@@ -348,6 +737,30 @@
   </div>
 </section>
 
+<!-- ================ JOURNEY ================ -->
+<section id="journey" class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Journey</p>
+      <h2>The road so far.</h2>
+    </div>
+
+    <div class="journey-grid">
+      <a class="shot shot--wide reveal" href="assets/journey/smiu-convocation.webp" data-lightbox="journey" data-caption="Receiving my BS Computer Science degree at the SMIU convocation"><img src="assets/journey/smiu-convocation.webp" srcset="assets/journey/smiu-convocation-thumb.webp 640w, assets/journey/smiu-convocation.webp 1280w" sizes="(max-width: 768px) 92vw, 560px" alt="" width="1280" height="914" loading="lazy" decoding="async" /><span class="shot-cap">Receiving my BS Computer Science degree at the SMIU convocation</span></a>
+      <a class="shot shot--tall reveal" href="assets/journey/smiu-graduation-portrait.webp" data-lightbox="journey" data-caption="BS Computer Science, Sindh Madressatul Islam University"><img src="assets/journey/smiu-graduation-portrait-thumb.webp" alt="" width="457" height="640" loading="lazy" decoding="async" /><span class="shot-cap">BS Computer Science, Sindh Madressatul Islam University</span></a>
+      <a class="shot shot--tall reveal" href="assets/journey/smiu-best-fyp-certificate.webp" data-lightbox="journey" data-caption="Best Final-Year Project certificate, SMIU"><img src="assets/journey/smiu-best-fyp-certificate-thumb.webp" alt="" width="480" height="640" loading="lazy" decoding="async" /><span class="shot-cap">Best Final-Year Project certificate, SMIU</span></a>
+      <a class="shot reveal" href="assets/journey/smiu-fyp-exhibition.webp" data-lightbox="journey" data-caption="Presenting TechShoor Agri at the SMIU Final-Year Project exhibition, Jul 2023"><img src="assets/journey/smiu-fyp-exhibition-thumb.webp" alt="" width="640" height="480" loading="lazy" decoding="async" /><span class="shot-cap">Presenting TechShoor Agri at the SMIU Final-Year Project exhibition, Jul 2023</span></a>
+      <div class="shot shot--tall shot--video reveal"><video class="shot-video" aria-label="Video: receiving my AI and Data Science advanced diploma certificate on stage" src="assets/journey/diploma-ceremony.mp4" poster="assets/journey/diploma-ceremony-poster.webp" preload="none" controls playsinline width="352" height="640"></video><span class="shot-cap">Receiving my AI and Data Science advanced diploma certificate</span></div>
+      <a class="shot reveal" href="assets/journey/iobm-teaching-lab.webp" data-lightbox="journey" data-caption="Teaching a programming lab at IoBM"><img src="assets/journey/iobm-teaching-lab-thumb.webp" alt="" width="640" height="480" loading="lazy" decoding="async" /><span class="shot-cap">Teaching a programming lab at IoBM</span></a>
+      <a class="shot shot--wide reveal" href="assets/journey/alnafi-team.webp" data-lightbox="journey" data-caption="With the Al Nafi team"><img src="assets/journey/alnafi-team.webp" srcset="assets/journey/alnafi-team-thumb.webp 640w, assets/journey/alnafi-team.webp 1280w" sizes="(max-width: 768px) 92vw, 560px" alt="" width="1280" height="720" loading="lazy" decoding="async" /><span class="shot-cap">With the Al Nafi team</span></a>
+      <a class="shot reveal" href="assets/journey/iobm-projects-wall.webp" data-lightbox="journey" data-caption="With my students' project posters at IoBM"><img src="assets/journey/iobm-projects-wall-thumb.webp" alt="" width="640" height="480" loading="lazy" decoding="async" /><span class="shot-cap">With my students' project posters at IoBM</span></a>
+      <a class="shot reveal" href="assets/talks/gutech-rag-workshop-audience.webp" data-lightbox="journey" data-caption="Workshop participants at GU Tech"><img src="assets/talks/gutech-rag-workshop-audience-thumb.webp" alt="" width="640" height="640" loading="lazy" decoding="async" /><span class="shot-cap">Workshop participants at GU Tech</span></a>
+      <a class="shot reveal" href="assets/journey/smiu-conference-certificate.webp" data-lightbox="journey" data-caption="Receiving a conference certificate of participation"><img src="assets/journey/smiu-conference-certificate-thumb.webp" alt="" width="640" height="563" loading="lazy" decoding="async" /><span class="shot-cap">Receiving a conference certificate of participation</span></a>
+      <a class="shot reveal" href="assets/journey/piaic-class.webp" data-lightbox="journey" data-caption="In a PIAIC AI class, where it started"><img src="assets/journey/piaic-class-thumb.webp" alt="" width="640" height="480" loading="lazy" decoding="async" /><span class="shot-cap">In a PIAIC AI class, where it started</span></a>
+    </div>
+  </div>
+</section>
+
 <!-- ================ CONTACT ================ -->
 <section id="contact" class="section contact">
   <div class="container">
@@ -369,7 +782,7 @@
 <!-- ================ FOOTER ================ -->
 <footer class="footer">
   <div class="container footer-inner">
-    <span>© 2026 Muhammad Azhar · Karachi, Pakistan</span>
+    <span>© <span data-year>2026</span> Muhammad Azhar · Karachi, Pakistan</span>
     <nav class="footer-links" aria-label="Social">
       <a href="https://github.com/azharthegeek" target="_blank" rel="noopener">GitHub</a>
       <a href="https://linkedin.com/in/azharthegeek" target="_blank" rel="noopener">LinkedIn</a>
