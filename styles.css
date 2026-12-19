@@ -676,6 +676,9 @@ h3 {
 a.shot { cursor: zoom-in; }
 .shot--wide { grid-column: span 2; }
 .shot--tall { grid-row: span 2; }
+/* keep faces in frame when a photo is cropped to the tile */
+.shot--top img { object-position: center 12%; }
+.shot--right img { object-position: 82% 28%; }
 .shot img,
 .shot-video { display: block; width: 100%; height: 100%; object-fit: cover; }
 .shot img { transition: transform 1s var(--ease); }
@@ -959,6 +962,7 @@ body.lightbox-open { overflow: hidden; }
   .journey-grid .shot--tall:nth-child(2) img { object-position: center 8%; }
   .cred-grid { grid-template-columns: repeat(2, 1fr); }
   .journey-grid { grid-template-columns: repeat(3, 1fr); }
+  .shot--wide-md { grid-column: span 2; } /* 23 cells + 1 = 8 full rows of 3 */
 }
 
 @media (min-width: 700px) and (max-width: 960px) {
@@ -1014,6 +1018,7 @@ body.lightbox-open { overflow: hidden; }
   .journey-grid .shot--tall:nth-child(2) { grid-row: span 2; }
   .cred-grid { grid-template-columns: 1fr; }
   .journey-grid { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 42vw; }
+  .shot--wide-md { grid-column: auto; }
   .lightbox { padding: 64px 12px 76px; }
   .lightbox-img { max-width: 92vw; max-height: 70vh; }
   .lightbox-prev,
